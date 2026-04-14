@@ -1,0 +1,53 @@
+:root {
+  /* Colores base */
+  --bg-primary: #0b1120;
+  --bg-secondary: #111827;
+  --bg-sidebar: #080e1c;
+  --bg-card: #111827;
+  --bg-input: #0b1120;
+  --bg-modal: #141c2e;
+
+  /* Bordes */
+  --border-primary: #1e293b;
+  --border-subtle: #1a2236;
+  --border-sidebar: #161f33;
+
+  /* Texto */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --text-faint: #475569;
+
+  /* Acentos */
+  --accent-indigo: #818cf8;
+  --accent-blue: #60a5fa;
+  --accent-green: #34d399;
+  --accent-green-dark: #059669;
+  --accent-yellow: #fbbf24;
+  --accent-red: #ef4444;
+  --accent-purple: #c084fc;
+  --accent-cyan: #67e8f9;
+
+  /* Semánticos */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-error: #dc2626;
+
+  /* Tipografía */
+  --font-body: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Radios */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 20px;
+
+  /* Sombras */
+  --shadow-toast: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+  /* Transiciones */
+  --transition-fast: all 0.12s ease;
+}
